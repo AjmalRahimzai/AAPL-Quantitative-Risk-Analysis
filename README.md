@@ -31,6 +31,10 @@ This repository implements an end-to-end institutional market risk, tail-risk ba
 * `notebooks/01_quant_risk_and_tail_modeling.ipynb` — Full interactive Google Colab notebook covering Modules 1–4, statistical hypothesis tests, and visualizations.
 * `README.md` — Executive summary and methodology overview for portfolio managers and risk teams.
 
+* 📄 **[Read the Full Executive Risk Report (PDF)](./AAPL_Quantitative_Risk_and_Portfolio_Report.pdf)**
+
+
+
 ## Tech Stack
 * **Python:** `NumPy`, `Pandas`, `SciPy` (`stats`, `optimize`), `Matplotlib`, `yfinance`
 * **Quantitative Methods:** Log-Return Decomposition, Cornish-Fisher Expansion, Kupiec POF & Christoffersen Conditional Coverage Backtests, RiskMetrics EWMA Volatility, Maximum Likelihood Student-t Calibration, SLSQP Constrained Efficient Frontier Optimization.
